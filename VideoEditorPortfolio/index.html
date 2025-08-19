@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Video Editing Services</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>VideoProEdit</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Transforming Ideas Into Visual Stories</h1>
+            <p>Professional video editing services tailored to your unique vision</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn primary-btn">View My Work</a>
+                <a href="#contact" class="btn secondary-btn">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="section-header">
+            <h2>Services</h2>
+            <p>Comprehensive video editing solutions for all your needs</p>
+        </div>
+        <div class="service-cards">
+            <div class="service-card">
+                <i class="fas fa-film"></i>
+                <h3>Commercial Editing</h3>
+                <p>Eye-catching promotional videos that drive engagement and conversions for your business.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-video"></i>
+                <h3>Social Media Content</h3>
+                <p>Optimized videos for social platforms that capture attention in crowded feeds.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-camera"></i>
+                <h3>Wedding & Events</h3>
+                <p>Beautiful, emotional edits that capture the most important moments of your special day.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-music"></i>
+                <h3>Music Videos</h3>
+                <p>Creative visuals that complement your sound and enhance your musical story.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-magic"></i>
+                <h3>Visual Effects</h3>
+                <p>Stunning VFX that add dimension and professional polish to your productions.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-palette"></i>
+                <h3>Color Grading</h3>
+                <p>Expert color correction and stylized grading to achieve your desired aesthetic.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="section-header">
+            <h2>Portfolio</h2>
+            <p>Check out some of my recent projects</p>
+        </div>
+        <div class="portfolio-filter">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="commercial">Commercial</button>
+            <button class="filter-btn" data-filter="social">Social Media</button>
+            <button class="filter-btn" data-filter="wedding">Wedding</button>
+            <button class="filter-btn" data-filter="music">Music</button>
+        </div>
+        <div class="portfolio-grid">
+            <!-- Add your portfolio items here. Each should have a thumbnail, category, and modal preview -->
+            <div class="portfolio-item" data-category="commercial">
+                <div class="portfolio-img">
+                    <img src="images/commercial1.jpg" alt="Commercial Project">
+                    <div class="portfolio-overlay">
+                        <h3>Brand Campaign</h3>
+                        <p>Television Commercial</p>
+                        <a href="#" class="portfolio-link" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                            <i class="fas fa-play"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="social">
+                <div class="portfolio-img">
+                    <img src="images/social1.jpg" alt="Social Media Project">
+                    <div class="portfolio-overlay">
+                        <h3>Product Launch</h3>
+                        <p>Instagram Campaign</p>
+                        <a href="#" class="portfolio-link" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                            <i class="fas fa-play"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="wedding">
+                <div class="portfolio-img">
+                    <img src="images/wedding1.jpg" alt="Wedding Project">
+                    <div class="portfolio-overlay">
+                        <h3>Sarah & John</h3>
+                        <p>Wedding Highlights</p>
+                        <a href="#" class="portfolio-link" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                            <i class="fas fa-play"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="music">
+                <div class="portfolio-img">
+                    <img src="images/music1.jpg" alt="Music Video Project">
+                    <div class="portfolio-overlay">
+                        <h3>Sonic Dreams</h3>
+                        <p>Music Video</p>
+                        <a href="#" class="portfolio-link" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                            <i class="fas fa-play"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="commercial">
+                <div class="portfolio-img">
+                    <img src="images/commercial2.jpg" alt="Commercial Project">
+                    <div class="portfolio-overlay">
+                        <h3>Tech Innovators</h3>
+                        <p>Product Launch Video</p>
+                        <a href="#" class="portfolio-link" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                            <i class="fas fa-play"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="social">
+                <div class="portfolio-img">
+                    <img src="images/social2.jpg" alt="Social Media Project">
+                    <div class="portfolio-overlay">
+                        <h3>Trending Challenge</h3>
+                        <p>TikTok Series</p>
+                        <a href="#" class="portfolio-link" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                            <i class="fas fa-play"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Video Modal -->
+        <div id="videoModal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div class="video-container">
+                    <iframe width="560" height="315" src="" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-header">
+            <h2>About Me</h2>
+            <p>Professional video editor with a passion for visual storytelling</p>
+        </div>
+        <div class="about-content">
+            <div class="about-image">
+                <img src="images/profile.jpg" alt="Video Editor Profile">
+            </div>
+            <div class="about-text">
+                <h3>Hi, I'm [Your Name]</h3>
+                <p>With over [X] years of experience in video editing and post-production, I've worked with clients ranging from small businesses to global brands. My passion lies in transforming raw footage into compelling visual stories that engage, inform, and inspire.</p>
+                <p>I specialize in [your specialties], and I'm proficient in industry-standard software including Adobe Premiere Pro, After Effects, DaVinci Resolve, and Final Cut Pro.</p>
+                <p>My approach focuses on understanding your unique needs and vision, then bringing that to life through careful editing, thoughtful pacing, and attention to detail.</p>
+                
+                <div class="skills">
+                    <h4>Technical Skills</h4>
+                    <div class="skill-bars">
+                        <div class="skill">
+                            <span>Adobe Premiere Pro</span>
+                            <div class="skill-bar"><div class="skill-level" style="width: 95%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <span>After Effects</span>
+                            <div class="skill-bar"><div class="skill-level" style="width: 90%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <span>DaVinci Resolve</span>
+                            <div class="skill-bar"><div class="skill-level" style="width: 85%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <span>Final Cut Pro</span>
+                            <div class="skill-bar"><div class="skill-level" style="width: 80%"></div></div>
+                        </div>
+                        <div class="skill">
+                            <span>Motion Graphics</span>
+                            <div class="skill-bar"><div class="skill-level" style="width: 75%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="section-header">
+            <h2>Client Testimonials</h2>
+            <p>What my clients have to say about my work</p>
+        </div>
+        <div class="testimonial-slider">
+            <div class="testimonial">
+                <div class="testimonial-content">
+                    <p>"Working with [Your Name] was an absolute pleasure. They took our concept and transformed it into a polished video that exceeded our expectations. Their attention to detail and creative input made all the difference."</p>
+                    <div class="client-info">
+                        <img src="images/client1.jpg" alt="Client">
+                        <div>
+                            <h4>Jane Smith</h4>
+                            <p>Marketing Director, XYZ Company</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial">
+                <div class="testimonial-content">
+                    <p>"The video editing services provided were outstanding. Professional, creative, and delivered ahead of schedule. Our product launch video received incredible engagement thanks to the expert editing work."</p>
+                    <div class="client-info">
+                        <img src="images/client2.jpg" alt="Client">
+                        <div>
+                            <h4>John Davis</h4>
+                            <p>CEO, ABC Startups</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial">
+                <div class="testimonial-content">
+                    <p>"Our wedding video brings tears to my eyes every time I watch it. The way [Your Name] captured the emotions and special moments of our day was truly magical. Worth every penny and more."</p>
+                    <div class="client-info">
+                        <img src="images/client3.jpg" alt="Client">
+                        <div>
+                            <h4>Emily & Michael</h4>
+                            <p>Wedding Clients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing">
+        <div class="section-header">
+            <h2>Pricing Plans</h2>
+            <p>Flexible options to meet your editing needs</p>
+        </div>
+        <div class="pricing-cards">
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <h3>Basic Package</h3>
+                    <div class="price">$499</div>
+                    <p>Perfect for small projects</p>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Up to 3 minutes of finished video</li>
+                    <li><i class="fas fa-check"></i> Basic color correction</li>
+                    <li><i class="fas fa-check"></i> Basic audio enhancement</li>
+                    <li><i class="fas fa-check"></i> 2 rounds of revisions</li>
+                    <li><i class="fas fa-check"></i> Delivery in HD (1080p)</li>
+                </ul>
+                <a href="#contact" class="btn primary-btn">Get Started</a>
+            </div>
+            <div class="pricing-card featured">
+                <div class="ribbon">Popular</div>
+                <div class="pricing-header">
+                    <h3>Standard Package</h3>
+                    <div class="price">$899</div>
+                    <p>Ideal for most business needs</p>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Up to 5 minutes of finished video</li>
+                    <li><i class="fas fa-check"></i> Advanced color grading</li>
+                    <li><i class="fas fa-check"></i> Professional audio mixing</li>
+                    <li><i class="fas fa-check"></i> Simple motion graphics</li>
+                    <li><i class="fas fa-check"></i> 3 rounds of revisions</li>
+                    <li><i class="fas fa-check"></i> Delivery in 4K</li>
+                </ul>
+                <a href="#contact" class="btn primary-btn">Get Started</a>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <h3>Premium Package</h3>
+                    <div class="price">$1,499</div>
+                    <p>For high-end productions</p>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Up to 10 minutes of finished video</li>
+                    <li><i class="fas fa-check"></i> Cinematic color grading</li>
+                    <li><i class="fas fa-check"></i> Advanced audio design</li>
+                    <li><i class="fas fa-check"></i> Custom motion graphics</li>
+                    <li><i class="fas fa-check"></i> Visual effects as needed</li>
+                    <li><i class="fas fa-check"></i> Unlimited revisions</li>
+                    <li><i class="fas fa-check"></i> Delivery in 4K + source files</li>
+                </ul>
+                <a href="#contact" class="btn primary-btn">Get Started</a>
+            </div>
+        </div>
+        <div class="custom-package">
+            <h3>Need a custom solution?</h3>
+            <p>Contact me for a tailored package that meets your specific requirements.</p>
+            <a href="#contact" class="btn secondary-btn">Request Custom Quote</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-header">
+            <h2>Get In Touch</h2>
+            <p>Ready to start your project? Reach out today!</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>hello@yourvideoeditor.com</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <h3>Phone</h3>
+                    <p>+1 (555) 123-4567</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Location</h3>
+                    <p>Los Angeles, CA</p>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-vimeo-v"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject">
+                    </div>
+                    <div class="form-group">
+                        <select id="service" name="service">
+                            <option value="" disabled selected>Select Service</option>
+                            <option value="commercial">Commercial Editing</option>
+                            <option value="social">Social Media Content</option>
+                            <option value="wedding">Wedding & Events</option>
+                            <option value="music">Music Videos</option>
+                            <option value="vfx">Visual Effects</option>
+                            <option value="color">Color Grading</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h2>VideoProEdit</h2>
+                <p>Professional Video Editing Services</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#services">Commercial Editing</a></li>
+                        <li><a href="#services">Social Media Content</a></li>
+                        <li><a href="#services">Wedding & Events</a></li>
+                        <li><a href="#services">Music Videos</a></li>
+                        <li><a href="#services">Visual Effects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 VideoProEdit. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
